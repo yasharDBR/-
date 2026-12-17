@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">هواشناسی ایران</string>
+    <string name="search_cities_hint">جستجوی نام شهر یا استان…</string>
+    <string name="select_city_title">انتخاب شهر</string>
+    <string name="favorite_cities_section">شهرهای برگزیده</string>
+    <string name="all_cities_section">همه شهرهای ایران</string>
+    <string name="no_cities_found">شهری با این نام پیدا نشد</string>
+    <string name="hourly_forecast_title">پیش‌بینی ۲۴ ساعت آینده</string>
+    <string name="daily_forecast_title">پیش‌بینی ۷ روز آینده</string>
+    <string name="feels_like">دمای احساس‌شده</string>
+    <string name="humidity">رطوبت</string>
+    <string name="wind_speed">سرعت باد</string>
+    <string name="pressure">فشار هوا</string>
+    <string name="uv_index">شاخص UV</string>
+    <string name="visibility">دید افقی</string>
+    <string name="precipitation">احتمال بارش</string>
+    <string name="sunrise_sunset">طلوع و غروب آفتاب</string>
+    <string name="sunrise">طلوع</string>
+    <string name="sunset">غروب</string>
+    <string name="today">امروز</string>
+    <string name="now">اکنون</string>
+    <string name="offline_banner_title">حالت آفلاین</string>
+    <string name="offline_banner_subtitle">اتصال اینترنت برقرار نیست؛ آخرین داده‌های ذخیره‌شده نمایش داده می‌شود.</string>
+    <string name="network_error_fallback">خطا در دریافت اطلاعات جدید. نمایش آخرین وضعیت ذخیره‌شده.</string>
+    <string name="network_error_no_cache">امکان برقراری ارتباط با سرور هواشناسی وجود ندارد. لطفاً اینترنت خود را بررسی کنید.</string>
+    <string name="retry">تلاش مجدد</string>
+    <string name="refresh">به‌روزرسانی</string>
+    <string name="last_updated">آخرین به‌روزرسانی:</string>
+    <string name="day_label">روز</string>
+    <string name="night_label">شب</string>
+    <string name="add_to_favorites">افزودن به برگزیده‌ها</string>
+    <string name="remove_from_favorites">حذف از برگزیده‌ها</string>
+    <string name="open_city_selector">انتخاب شهر</string>
+    <string name="close_dialog">بستن</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "هواشناسی ایران",
+  "description": "اپلیکیشن هواشناسی بومی ایران با پشتیبانی از بیش از ۳۳ شهر، تقویم جلالی، پیش‌بینی ساعتی و هفت‌روزه و پشتیبانی آفلاین",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
